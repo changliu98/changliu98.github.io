@@ -66,6 +66,8 @@
   </div>
 
   {%- comment -%} Venue and links share one line; each is a flex item separated by a middle dot in CSS. {%- endcomment -%}
+  {%- comment -%} An entry that names a venue is an accepted paper and its venue is set in bold; preprints are not. {%- endcomment -%}
+  {%- assign accepted = true -%}
   {%- capture venue -%}
     {%- if entry.venue_short -%}
       {{ entry.venue_short }}
@@ -74,15 +76,17 @@
     {%- elsif entry.type == 'inproceedings' or entry.type == 'incollection' -%}
       {{ entry.booktitle }}{% if entry.year %}, {{ entry.year }}{% endif %}
     {%- elsif entry.eprint or entry.arxiv -%}
+      {%- assign accepted = false -%}
       arXiv preprint{% if entry.year %}, {{ entry.year }}{% endif %}
     {%- elsif entry.year -%}
+      {%- assign accepted = false -%}
       {{ entry.year }}
     {%- endif -%}
   {%- endcapture -%}
   {%- assign venue = venue | strip -%}
 
   <div class="meta">
-    {%- if venue != '' %}<span class="venue">{{ venue }}</span>{% endif -%}
+    {%- if venue != '' %}<span class="venue{% if accepted %} venue-accepted{% endif %}">{{ venue }}</span>{% endif -%}
     {%- if entry.abstract %}<a class="abstract" role="button">Abstract</a>{% endif -%}
     {%- if entry.pdf -%}
       {%- if entry.pdf contains '://' -%}

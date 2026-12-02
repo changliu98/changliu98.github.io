@@ -354,6 +354,11 @@ a {
       font-size: inherit;
     }
 
+    // Accepted papers: venue in bold; preprints stay regular
+    .venue-accepted {
+      font-weight: 600;
+    }
+
     a {
       color: var(--global-theme-color);
       font-weight: 500;
