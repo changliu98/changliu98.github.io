@@ -77,6 +77,7 @@ facebook_id: # your facebook id
 flickr_id: # your flickr id
 github_username: changliu98 # your GitHub user name
 gitlab_username: # your GitLab user name
+huggingface_username: changliu8541 # your Hugging Face user name
 ieee_id: # your ieeexplore.ieee.org/author/id
 instagram_id: # your instagram id
 kaggle_id: # your kaggle id
@@ -487,7 +488,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:wght@400;600&display=swap"
+      fonts: "https://fonts.googleapis.com/css2?family=Charis+SIL:ital,wght@0,400;0,700;1,400&display=swap"
   highlightjs:
     integrity:
       css:
