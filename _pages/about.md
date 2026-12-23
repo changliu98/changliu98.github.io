@@ -19,5 +19,5 @@ I am a Ph.D. candidate in Computer Science at Syracuse University, advised by [K
 My work bridges distributed systems, formal methods, and AI evaluation, including AWS-scale compilation pipelines curating 1.3M+ binaries (NeurIPS ’24), differential fuzzing harnesses auditing LLM decompilers (AAAI ’27), Coq-verified translation validation, and agentic frameworks that synthesize deterministic, inspectable symbolic analyzers.
 
 <div class="callout" markdown="1">
-**I'm seeking a full-time position beginning Fall 2027.** If your team has an opening, or you know someone who does, I'd be grateful for an introduction.
+**I'm seeking a full-time position beginning Dec 2027.** If your team has an opening, or you know someone who does, I'd be grateful for an introduction.
 </div>
